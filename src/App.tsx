@@ -189,7 +189,7 @@ function Hero(){
             <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full text-xs font-bold tracking-widest uppercase mb-7"
               style={{background:`rgba(245,227,232,.85)`,color:T.burgundy,border:`1px solid rgba(198,160,74,.45)`}}>
               <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{background:T.rose}}/>
-              Hair Raiserz Luxe · Zirakpur, Punjab
+              Hair Raiserz Luxe · Uptown Insignia . Zirakpur, Punjab
             </div>
 
             <h1 style={{fontFamily:"'Playfair Display',serif",lineHeight:1.08,color:T.burgundy}}
@@ -686,7 +686,7 @@ function Reviews(){
 
 /* ── FAQ ── */
 const FAQS=[
-  {q:'How do I book an appointment?',       a:'Call or WhatsApp us at +91 7986722206, or fill in the booking form on this page. For bridal slots, we recommend booking 2–4 months in advance.'},
+  {q:'How do I book an appointment?',       a:' WhatsApp us at +91 7986722206 .'},
   {q:'Where is the studio located?',        a:'Hair Raiserz is located at Upper Ground Floor, Uptown Insignia, PR7, Zirakpur.'},
   {q:'What products do you use?',           a:'We use MAC, Charlotte Tilbury, Huda Beauty, Armani Beauty and other luxury professional brands — always skin-safe and long-lasting.'},
   {q:'Do you offer airbrush makeup?',       a:'Yes! We specialise in HD airbrush makeup — a feather-light, flawless finish perfect for brides who want all-day wear and stunning photographs.'},
@@ -789,7 +789,7 @@ function Contact(){
               {[
                 ['📍','Studio Address','Upper Ground Floor, Uptown Insignia, PR7, Zirakpur'],
                 ['📞','Phone / WhatsApp','+91 7986722206'],
-                ['🕐','Studio Hours','Mon–Sun: 8:00 AM – 8:00 PM'],
+                ['🕐','Studio Hours','Mon–Sun'],
                 ['📌','Landmark','Uptown Insignia, PR7, Zirakpur'],
               ].map(([icon,label,value])=>(
                 <div key={label} className="flex gap-4">
@@ -853,7 +853,7 @@ function CTA(){
             style={{borderColor:T.goldSoft,color:T.ivory}}
             onMouseEnter={e=>{(e.currentTarget as HTMLElement).style.background='rgba(255,248,243,.12)'}}
             onMouseLeave={e=>{(e.currentTarget as HTMLElement).style.background='transparent'}}>
-            📞 Call Now
+            📞 WhatsApp Now
           </a>
         </div>
         <div className="flex justify-center items-center gap-4">
@@ -919,7 +919,7 @@ function Footer(){
             <div className="space-y-3 text-xs" style={{fontFamily:"'Poppins',sans-serif",color:'rgba(255,248,243,.72)'}}>
               <p>📍 Upper Ground Floor, Uptown Insignia, PR7, Zirakpur</p>
               <p>📞 +91 7986722206</p>
-              <p>🕐 Mon–Sun: 8 AM – 8 PM</p>
+              <p>🕐 Mon–Sun</p>
             </div>
           </div>
         </div>
