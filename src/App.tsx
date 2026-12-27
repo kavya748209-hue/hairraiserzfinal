@@ -198,9 +198,9 @@ function Hero(){
               <span className="italic" style={{color:T.rose}}>timeless brides.</span>
             </h1>
 
-            <p style={{fontFamily:"'Great Vibes',cursive",fontSize:'2rem',color:T.gold,lineHeight:1.2}} className="mb-5">
-              Hair Raiserz
-            </p>
+            <p style={{fontFamily:"'Great Vibes',cursive",fontSize:'2rem',color:'#790D27',lineHeight:1.2}} className="mb-5">
+  Hair Raiserz
+</p>
 
             <p className="text-base leading-relaxed max-w-md mb-10"
               style={{fontFamily:"'Poppins',sans-serif",color:T.text}}>
